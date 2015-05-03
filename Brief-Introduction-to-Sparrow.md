@@ -1,5 +1,3 @@
-# Brief introduction to Sparrow
-
 This page provides a small introduction into Sparrow programming language. We expose the basic features that allow users to write traditional programs. The aim is to introduce the basic concepts that users will encounter while programming in Sparrow, without diving into more complex features.
 
 ## Hello, world!
