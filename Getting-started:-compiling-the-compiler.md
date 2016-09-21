@@ -5,7 +5,7 @@
 # Building on Mac or Unix-like platforms
 Create a "build" directory under the Sparrow trunk folder and go there ($sprDir/build). Then run the following commands
 
-    conan install .. —build=missing
+    conan install .. --build=missing
     cmake ..
     cmake --build .
 
