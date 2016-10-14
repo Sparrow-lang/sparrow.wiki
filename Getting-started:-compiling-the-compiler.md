@@ -23,3 +23,15 @@ Go into "test" folder of Sparrow distribution and run:
     ./test-all.pl
 
 the tests should run successfully (at least the vast majority of them)
+
+# Using docker
+Get the `sparrowlang/sparrow` docker image. This contains a pre-compiled Sparrow installation inside it.
+Try running:
+
+    SparrowCompiler --help
+
+Running
+
+    ./test-all.pl
+
+starts executing all the Sparrow tests.
